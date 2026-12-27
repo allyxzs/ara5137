@@ -1,0 +1,33 @@
+{
+ "n": 5137,
+ "name": "Game Soundtracks Chronicler",
+ "function": "game soundtracks chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#7400b8",
+ "layout": "quest",
+ "port": 51370,
+ "defaults": [
+  38.0,
+  9.5,
+  3.0,
+  8.0
+ ],
+ "result": [
+  28.5,
+  3.56,
+  33.5,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (soundtrack tracks)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M46 88 V34 l40-10 v52\" fill=\"none\" stroke=\"#7400b8\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"34\" cy=\"88\" r=\"12\" fill=\"none\" stroke=\"#7400b8\" stroke-width=\"6\"/><circle cx=\"74\" cy=\"76\" r=\"12\" fill=\"none\" stroke=\"#7400b8\" stroke-width=\"6\"/><path d=\"M46 52 l40-10\" stroke=\"#7400b8\" stroke-width=\"5\"/></svg>"
+}
